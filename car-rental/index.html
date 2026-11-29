@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DriveNow Car Rentals</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>DriveNow</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#cars">Our Cars</a>
+            <a href="#rates">Rates</a>
+            <a href="#booking">Book Now</a>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h2>Find the Perfect Car for Your Journey</h2>
+        <p>Reliable, affordable and comfortable car rentals.</p>
+        <a href="#cars">Explore Our Cars</a>
+    </section>
+
+    <section id="cars">
+        <h2>Our Fleet</h2>
+
+        <div class="car-container">
+
+            <div class="car-card">
+                <h3>Toyota Corolla</h3>
+                <p>Category: Economy</p>
+                <p>Ksh 3,500 per day</p>
+            </div>
+
+            <div class="car-card">
+                <h3>Toyota Premio</h3>
+                <p>Category: Sedan</p>
+                <p>Ksh 5,000 per day</p>
+            </div>
+
+            <div class="car-card">
+                <h3>Toyota Prado</h3>
+                <p>Category: SUV</p>
+                <p>Ksh 10,000 per day</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="rates">
+        <h2>Rental Rates</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Car</th>
+                    <th>Category</th>
+                    <th>Price Per Day</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Toyota Corolla</td>
+                    <td>Economy</td>
+                    <td>Ksh 3,500</td>
+                </tr>
+
+                <tr>
+                    <td>Toyota Premio</td>
+                    <td>Sedan</td>
+                    <td>Ksh 5,000</td>
+                </tr>
+
+                <tr>
+                    <td>Toyota Prado</td>
+                    <td>SUV</td>
+                    <td>Ksh 10,000</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="booking">
+        <h2>Book a Car</h2>
+
+        <form id="booking-form">
+
+            <label for="customer-name">Full Name</label>
+            <input type="text" id="customer-name" required>
+
+            <label for="car-type">Select Car</label>
+            <select id="car-type" required>
+                <option value="">Choose a car</option>
+                <option value="3500">Toyota Corolla</option>
+                <option value="5000">Toyota Premio</option>
+                <option value="10000">Toyota Prado</option>
+            </select>
+
+            <label for="days">Number of Days</label>
+            <input type="number" id="days" min="1" required>
+
+            <label for="age">Driver's Age</label>
+            <input type="number" id="age" min="18" required>
+
+            <label for="license">Driving License Number</label>
+            <input type="text" id="license" required>
+
+            <button type="submit">Calculate Rental</button>
+
+        </form>
+
+        <p id="total-cost"></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 DriveNow Car Rentals</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
