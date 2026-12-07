@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,44 +11,47 @@
 
 <body>
 
-    <!-- Header and Navigation -->
+    <!-- HEADER -->
     <header>
-        <h1>DriveNow Car Rental</h1>
+        <h1>DriveNow</h1>
 
         <nav>
             <a href="#home">Home</a>
-            <a href="#cars">Our Cars</a>
+            <a href="#fleet">Our Cars</a>
             <a href="#rates">Rates</a>
             <a href="#booking">Book Now</a>
         </nav>
     </header>
 
 
-    <!-- Home Section -->
-    <section id="home" class="hero">
+    <!-- HOMEPAGE -->
+    <section class="hero" id="home">
+
         <h2>Welcome to DriveNow Car Rental</h2>
 
         <p>
-            Find the perfect car for your journey.
-            Affordable prices, reliable vehicles and excellent service.
+            Your journey, our priority.
+            Find the perfect car for your next trip.
         </p>
 
-        <a href="#cars" class="btn">Explore Our Cars</a>
+        <a href="#fleet" class="btn">Explore Our Fleet</a>
+
     </section>
 
 
-    <!-- Our Fleet Section -->
-    <section id="cars" class="fleet">
+    <!-- CAR FLEET -->
+    <section id="fleet">
 
         <h2>Our Fleet</h2>
 
         <div class="car-container">
 
-            <!-- Toyota Corolla -->
+            <!-- TOYOTA COROLLA -->
             <div class="car-card">
 
-                <img src="images/toyota-corolla.jpg"
-                     alt="Toyota Corolla">
+                <img
+                    src="https://images.unsplash.com/photo-1623869675781-80aa31012a5a?w=800"
+                    alt="White Toyota Corolla-style sedan">
 
                 <h3>Toyota Corolla</h3>
 
@@ -60,11 +62,12 @@
             </div>
 
 
-            <!-- Toyota Premio -->
+            <!-- TOYOTA PREMIO -->
             <div class="car-card">
 
-                <img src="images/toyota-premio.jpg"
-                     alt="Toyota Premio">
+                <img
+                    src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800"
+                    alt="Blue car">
 
                 <h3>Toyota Premio</h3>
 
@@ -75,11 +78,12 @@
             </div>
 
 
-            <!-- Toyota Prado -->
+            <!-- TOYOTA PRADO -->
             <div class="car-card">
 
-                <img src="images/toyota-prado.jpg"
-                     alt="Toyota Prado">
+                <img
+                    src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=800"
+                    alt="White SUV">
 
                 <h3>Toyota Prado</h3>
 
@@ -94,99 +98,109 @@
     </section>
 
 
-    <!-- Rental Rates Section -->
+    <!-- RENTAL RATES -->
     <section id="rates">
 
         <h2>Rental Rates</h2>
 
         <table>
 
-            <tr>
-                <th>Car Model</th>
-                <th>Category</th>
-                <th>Daily Rate</th>
-            </tr>
+            <thead>
+                <tr>
+                    <th>Car Model</th>
+                    <th>Category</th>
+                    <th>Daily Rate</th>
+                </tr>
+            </thead>
 
-            <tr>
-                <td>Toyota Corolla</td>
-                <td>Economy</td>
-                <td>Ksh 3,500</td>
-            </tr>
+            <tbody>
 
-            <tr>
-                <td>Toyota Premio</td>
-                <td>Sedan</td>
-                <td>Ksh 5,000</td>
-            </tr>
+                <tr>
+                    <td>Toyota Corolla</td>
+                    <td>Economy</td>
+                    <td>Ksh 3,500</td>
+                </tr>
 
-            <tr>
-                <td>Toyota Prado</td>
-                <td>SUV</td>
-                <td>Ksh 10,000</td>
-            </tr>
+                <tr>
+                    <td>Toyota Premio</td>
+                    <td>Sedan</td>
+                    <td>Ksh 5,000</td>
+                </tr>
+
+                <tr>
+                    <td>Toyota Prado</td>
+                    <td>SUV</td>
+                    <td>Ksh 10,000</td>
+                </tr>
+
+            </tbody>
 
         </table>
 
     </section>
 
 
-    <!-- Booking Section -->
+    <!-- BOOKING FORM -->
     <section id="booking">
 
         <h2>Book Your Car</h2>
 
         <form id="bookingForm">
 
-            <label for="customerName">Full Name:</label>
+            <label for="customerName">Full Name</label>
 
-            <input type="text"
-                   id="customerName"
-                   placeholder="Enter your full name"
-                   required>
+            <input
+                type="text"
+                id="customerName"
+                placeholder="Enter your full name"
+                required>
 
 
-            <label for="carType">Select Car:</label>
+            <label for="carType">Select Car</label>
 
             <select id="carType" required>
 
                 <option value="">Choose a car</option>
 
-                <option value="3500">Toyota Corolla</option>
+                <option value="3500">Toyota Corolla - Ksh 3,500</option>
 
-                <option value="5000">Toyota Premio</option>
+                <option value="5000">Toyota Premio - Ksh 5,000</option>
 
-                <option value="10000">Toyota Prado</option>
+                <option value="10000">Toyota Prado - Ksh 10,000</option>
 
             </select>
 
 
-            <label for="days">Number of Rental Days:</label>
+            <label for="days">Number of Days</label>
 
-            <input type="number"
-                   id="days"
-                   min="1"
-                   placeholder="Enter number of days"
-                   required>
-
-
-            <label for="age">Driver's Age:</label>
-
-            <input type="number"
-                   id="age"
-                   min="1"
-                   placeholder="Enter your age"
-                   required>
+            <input
+                type="number"
+                id="days"
+                min="1"
+                placeholder="Enter rental days"
+                required>
 
 
-            <label for="licence">Driving Licence Number:</label>
+            <label for="age">Driver's Age</label>
 
-            <input type="text"
-                   id="licence"
-                   placeholder="Enter licence number"
-                   required>
+            <input
+                type="number"
+                id="age"
+                min="1"
+                placeholder="Enter your age"
+                required>
 
 
-            <button type="submit">Book Now</button>
+            <label for="licence">Driving Licence Number</label>
+
+            <input
+                type="text"
+                id="licence"
+                placeholder="Enter licence number"
+                required>
+
+
+            <button type="submit">Calculate Rental Cost</button>
 
             <p id="result"></p>
 
@@ -195,7 +209,7 @@
     </section>
 
 
-    <!-- Footer -->
+    <!-- FOOTER -->
     <footer>
 
         <p>&copy; 2026 DriveNow Car Rental. All Rights Reserved.</p>
@@ -203,9 +217,8 @@
     </footer>
 
 
-    <!-- JavaScript -->
+    <!-- JAVASCRIPT -->
     <script src="script.js"></script>
 
 </body>
-
 </html>
